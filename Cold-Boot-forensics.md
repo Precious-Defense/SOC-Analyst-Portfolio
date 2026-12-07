@@ -40,6 +40,7 @@ Screenshots showing:
 - Successful placement of all 7 components.
 - Successful boot and evidence recovery.
 - Confirmation that the email was sent.
+- TryHackMe Room [Cold Boot](https://tryhackme.com/room/insideacomputerQwe?utm_campaign=social_share&utm_medium=social&utm_content=room&utm_source=copy&share_date=2026-12-04&sharerId=6b110de38cb8cdf968e20d34)
 
 ## 7. Key Takeaway
 
